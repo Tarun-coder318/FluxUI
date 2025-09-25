@@ -1,0 +1,18 @@
+.fx-btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.fx-btn-primary {
+  background: #3b82f6;
+  color: white;
+}
+
+.fx-btn-secondary {
+  background: #e5e7eb;
+  color: #374151;
+}

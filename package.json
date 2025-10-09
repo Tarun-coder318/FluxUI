@@ -1,5 +1,5 @@
 {
-  "name": "fluxui",
+  "name": "tarun/fluxui",
   "version": "0.1.1",
   "description": "A beautiful React UI library built with TypeScript and CSS",
   "type": "module",

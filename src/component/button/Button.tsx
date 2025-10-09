@@ -2,7 +2,7 @@ import React, { CSSProperties } from "react";
 
 export interface ButtonProps {
   children: React.ReactNode;
-  variant?: "primary" | "secondary" | "danger" | "success";
+  variant?: "primary" | "secondary" | "danger" | "success"| null;
   size?: "sm" | "md" | "lg";
   className?: string;
   style?: CSSProperties;
@@ -118,7 +118,7 @@ export const Button: React.FC<ButtonProps> = ({
     .gradient-hover {
       position: relative;
       overflow: hidden;
-      color: white; /* Move common color to the base class */
+      color: white; 
       transition: all 0.4s ease, background-position 0.4s ease;
        font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   text-transform: uppercase;

@@ -1,7 +1,7 @@
 {
   "name": "fluxui",
   "version": "0.1.0",
-  "description": "A beautiful React UI library built with TypeScript and Tailwind CSS",
+  "description": "A beautiful React UI library built with TypeScript and CSS",
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
@@ -43,7 +43,7 @@
     "tailwindcss",
     "typescript"
   ],
-  "author": "Your Name",
+  "author": "TarunCoder",
   "license": "MIT",
   "dependencies": {
     "react-icons": "^5.5.0"

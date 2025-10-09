@@ -1,6 +1,6 @@
 {
   "name": "fluxui",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A beautiful React UI library built with TypeScript and CSS",
   "type": "module",
   "main": "./dist/index.cjs",
